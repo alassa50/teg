@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="240" viewBox="0 0 360 240">
+  <title>The Engineer's Guild — Une Guilde pour apprendre à penser</title>
+  <g transform="translate(132 28)" fill="none">
+    <circle cx="48" cy="48" r="40" stroke="#d7ae60" stroke-width="2"/>
+    <circle cx="48" cy="48" r="32" stroke="#d7ae60" stroke-opacity=".38"/>
+    <path d="M48 20 53.5 42.5 76 48l-22.5 5.5L48 76l-5.5-22.5L20 48l22.5-5.5L48 20Z" fill="#d7ae60"/>
+    <circle cx="48" cy="48" r="5" fill="#101827"/>
+    <path d="m23 24 6 6m44 36 6 6m-50 0 6-6m38-38 6-6" stroke="#60c7c1" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="180" y="168" text-anchor="middle" fill="#f4ebdd" font-family="Georgia, serif" font-size="27">The Engineer's Guild</text>
+  <text x="180" y="196" text-anchor="middle" fill="#bbc5d3" font-family="Arial, sans-serif" font-size="14">Une Guilde pour apprendre à penser</text>
+</svg>
