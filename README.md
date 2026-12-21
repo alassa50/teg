@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/branding/logo/branding-guild-wordmark.svg" alt="The Engineer's Guild" width="520">
+  <img src="assets/branding/logo/branding-guild-wordmark-light.svg" alt="The Engineer's Guild" width="520">
 
   **Une aventure interactive pour apprendre à comprendre, décider et construire des systèmes durables.**
 
